@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clothing Brand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sarthak Clothing Brand</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Our Products</h2>
+    <div class="product-container">
+      <!-- Product 1 -->
+      <div class="product">
+        <img src="https://i.postimg.cc/fT5y49wy/Screenshot-2025-08-21-05-39-11-51-680d03679600f7af0b4c700c6b270fe7.jpg" alt="Classic T-shirt">
+        <h3>Classic T-Shirt</h3>
+        <p class="price">₹499</p>
+        <button onclick="addToCart('Classic T-Shirt', 499)">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product">
+        <img src="https://i.postimg.cc/T3CDcsyk/Screenshot-2025-08-21-05-35-04-37-680d03679600f7af0b4c700c6b270fe7.jpg" alt="Baggy Jeans">
+        <h3>Baggy Jeans</h3>
+        <p class="price">₹999</p>
+        <button onclick="addToCart('Baggy Jeans', 999)">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product">
+        <img src="https://i.postimg.cc/654ZhT9P/Screenshot-2025-08-21-05-33-11-88-680d03679600f7af0b4c700c6b270fe7.jpg" alt="Cool Hoodie">
+        <h3>Cool Hoodie</h3>
+        <p class="price">₹1,499</p>
+        <button onclick="addToCart('Cool Hoodie', 1499)">Add to Cart</button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product">
+        <img src="https://i.postimg.cc/pT8r3cTM/Screenshot-2025-08-21-05-37-04-49-680d03679600f7af0b4c700c6b270fe7.jpg" alt="Sunglasses">
+        <h3>Sunglasses</h3>
+        <p class="price">₹799</p>
+        <button onclick="addToCart('Sunglasses', 799)">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Cart Section -->
+  <section class="cart">
+    <h2>Shopping Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: </p>
+    <button onclick="clearCart()">Clear Cart</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Clothing Brand</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
